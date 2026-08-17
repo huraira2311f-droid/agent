@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SSIC AI Assistant</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- CHAT BUTTON -->
+
+    <button id="chatButton"
+            class="chat-button"
+            aria-label="Open SSIC AI Assistant">
+
+        <span>💬</span>
+
+    </button>
+
+
+    <!-- CHAT WINDOW -->
+
+    <div id="chatWindow"
+         class="chat-window">
+
+        <!-- HEADER -->
+
+        <div class="chat-header">
+
+            <div class="bot-profile">
+
+                <div class="bot-avatar">
+                    🤖
+                </div>
+
+                <div>
+
+                    <h3>SSIC shop asistant</h3>
+
+                    <span>
+                        ● Online
+                    </span>
+
+                </div>
+
+            </div>
+
+            <button id="closeButton"
+                    class="close-button">
+
+                ×
+
+            </button>
+
+        </div>
+
+
+        <!-- MESSAGES -->
+
+        <div id="messages"
+             class="messages">
+
+            <div class="message bot-message">
+
+                <div class="message-avatar">
+                    🤖
+                </div>
+
+                <div class="message-content">
+
+                    <p>
+                        Assalam-o-Alaikum! 👋
+                    </p>
+
+                    <p>
+                        Main SSIC AI Assistant hoon.
+                        Main products, prices, categories
+                        aur SSIC website ki information
+                        ke baare mein aapki help kar sakta hoon.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- TYPING -->
+
+        <div id="typing"
+             class="typing hidden">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+            AI is typing...
+
+        </div>
+
+
+        <!-- QUICK QUESTIONS -->
+
+        <div class="quick-questions">
+
+            <button data-question="SSIC ke products kya hain?">
+                🛍 Products
+            </button>
+
+            <button data-question="Sab se sasta product konsa hai?">
+                💰 Cheapest
+            </button>
+
+            <button data-question="Textile products batao">
+                🧵 Textile
+            </button>
+
+            <button data-question="SSIC ka contact number kya hai?">
+                📞 Contact
+            </button>
+
+        </div>
+
+
+        <!-- INPUT -->
+
+        <form id="chatForm"
+              class="chat-input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Apna sawal likhein..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit"
+                    id="sendButton">
+
+                ➤
+
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
